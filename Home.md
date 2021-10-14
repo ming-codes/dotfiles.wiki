@@ -2,7 +2,7 @@ Welcome to the dotfiles wiki!
 
 v2
 
-<a href="#">
+<a href="javascript:alert('book')">
   Bookmarklet
 </a>
 
